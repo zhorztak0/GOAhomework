@@ -1,0 +1,51 @@
+table{
+    text-align: center;
+}
+
+th:nth-child(1){
+    background-color: chartreuse;
+}
+
+th:nth-child(2){
+    background-color: rgb(230, 20, 50);
+}
+
+th:nth-child(3){
+    background-color: rgb(184, 134, 11);
+}
+
+tr:nth-child(1) td:nth-child(1){
+    background-color: rgb(184, 134, 11);
+}
+
+tr:nth-child(1) td:nth-child(2),
+tr:nth-child(1) td:nth-child(3){
+    background-color: rgb(143, 188, 143);
+}
+
+tr:nth-child(2) td:nth-child(1),
+tr:nth-child(4) td:nth-child(2){
+    background-color: rgb(30, 180, 240);
+}
+
+tr:nth-child(3) td:nth-child(1),
+tr:nth-child(2) td:nth-child(3){
+    background-color: rgb(255, 255, 170);
+}
+
+tr:nth-child(4) td:nth-child(1),
+tr:nth-child(2) td:nth-child(2){
+    background-color: rgb(130, 0, 130);
+}
+
+tr:nth-child(3) td:nth-child(2){
+    background-color:rgb(230, 20, 50);
+}
+
+tr:nth-child(3) td:nth-child(3){
+    background-color: chartreuse;
+}
+
+tr:nth-child(4) td:nth-child(3){
+    background-color: rgb(80,80,140);
+}

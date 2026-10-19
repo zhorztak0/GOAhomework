@@ -1,0 +1,17 @@
+table{
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+th{
+    background-color:rgb(227, 224, 224);
+    font-weight: bold;
+}
+
+th, td{
+    border: 2px solid #e0d8d8;
+}
+
+td{
+    background-color: white;
+}

@@ -1,0 +1,76 @@
+#title{
+    text-align: center;
+}
+
+body{
+    background: white;
+    font-family: sans-serif;
+}
+
+table{
+    width: 100%;
+    border: 1px solid #dadce0;
+    border-collapse: collapse;
+    text-align: center;
+}
+a:hover{
+    background: white;
+    border: 0px solid #dadce0;
+    color: rgb(5, 154, 30);
+    text-decoration: none;
+}
+
+a:link{
+    text-decoration: none;
+    color: #000000;
+}
+
+a:active{
+    color: rgb(55, 5, 154);
+}
+
+p{
+    text-align: center;
+}
+
+h5{
+    text-align: left;
+    
+}
+
+th {
+    background-color: rgb(16, 16, 42);
+    color: white;
+    font-size: 20px;
+}
+
+footer {
+    background-color: rgb(16, 16, 42);
+    color: #e0e1dd;
+    text-align: center;
+}
+
+.navbar {
+    background-color: #0b1e36;
+    text-align: center;
+}
+
+.navbar a:link, .navbar a:visited {
+    color: white;
+    text-decoration: none;
+
+}
+
+.navbar a:hover {
+    color: #0a4608;
+    text-decoration: underline;
+}
+
+.navbar a:active {
+    color: red;
+}
+
+.navbar, a:link, .navbar, a:visited {
+    color: rgb(109, 13, 13);
+    text-decoration: none;
+}
