@@ -4,124 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Real Madrid</title>
-    <style>     
+    <style>
         body {
+            background: rgb(186, 195, 212);
             font-family: sans-serif;
-            background-color: #ffffff;
-            
+            margin: 0;
+            text-align: center;
         }
+
+        header {
+            background-color: #101d38;
+            color: white;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: #101d38;
+            text-align: center;
+            padding: 15px;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+           color: #e5b82e;
+        }  
 
         table{
             border: 1px solid #dadce0;
             border-collapse: collapse;
         }
 
-        a:hover{
-            background: white;
-            border: 0px solid #dadce0;
-            color: rgb(5, 154, 30);
-            text-decoration: none;
-        }
-        
         h1{
             color: black;
         }
 
-        a:link{
-            text-decoration: none;
-            color: #000000;
+        input, textarea{
+            border-radius: 50px;
+            border: 15px solid #ffffff;
         }
 
-        a:active{
-            color: rgb(55, 5, 154);  
+        button{
+            border-radius: 50px;
+            background-color: #7c73e6;
+            color: white;
+            padding: 10px;
         }
 
         footer {
-            background-color: rgb(16, 16, 42);
+            background-color: #101d38;
             color: #e0e1dd;
             text-align: center;
+            padding: 5px;
         }
-        h5 {
-            text-align: left;
-        }
-        
-        .navbar {
-            background-color: #0b1e36;
-            text-align: center;
-            
-        }
-
-        .navbar, a:link, .navbar, a:visited {
-            color: white;
-            text-decoration: none;
-            font-size: 16px;
-        }
-
-        .navbar a:hover {
-            color: #0a4608;
-            text-decoration: underline;
-        }
-
-        .navbar a:active {
-            color: red;
-        }
-
-        h2 {
-            color: #0b1e36;
-            text-align: center;
-        }
-
-        label {
-            font-size: 14px;
-        }
-
-        input{
-            border: 1px solid #ccc;
-            font-size: 14px;
-        }
-
-        .submit-btn {
-            background-color: #0b1e36;
-            color: white;
-            border: none;
-            font-size: 16px;
-        }
-
-        .submit-btn:hover {
-            background-color: #febe10;
-            color: #0b1e36;
-        }
-
-        .register-text a {
-            color: #0b1e36;
-            text-decoration: none;
-        }
-
-        .register-text a:hover {
-            text-decoration: underline;
-        }
-
 
     </style>
 </head>
 <body>
     <header>
-         
-        <table>
-            <tr>
-                <td style="text-align: left;">
-                    <h1>Real Madrid</h1>
-                </td>  
-        
-                <td style="text-align: right;"> 
-                    <img src="https://assets.footylogos.com/logos/real-madrid-black-logo-footylogos.svg"  width="60">
-                </td>
-            </tr>
-        </table> 
+        <h1 style="color: gold;">Real Madrid</h1>     
+        <img src="https://www.edigitalagency.com.au/wp-content/uploads/Real-Madrid-logo-white-PNG-large-size.png" width="50">
+    </header>
 
         <b>
-        <nav class="navbar"> 
-            <a href="index.html">Main</a>
+        <nav>
+            <a href="main.html">Main</a>
             <a href="players.html">Players</a>
             <a href="trophies.html">Trophies</a>
             <a href="history.html">History</a>
@@ -130,38 +81,35 @@
         </b>
     </header>
 
-    
     <main>
-        <div >
-            <h2>Madridista Sign In</h2>
-        <br>
+        <h1>Madridista Sigh in</h1>
+
         <form>
-            <label for="email">Email Address:</label>
-            <input type="email" id="email" placeholder="example@gmail.com" required>
-            <br><br>
+    
+        <input type="text" placeholder="Full Name">
+        <br><br>
 
-            <label for="password">Password:</label>
-            <input type="password" id="password" placeholder="••••••••" required>
+        <input type="email" placeholder="E-mail">
+        <br><br>
 
-            <br><br>
+        <input type="tel" placeholder="Phone">
+        <br><br>
 
-            <button type="submit" class="submit-btn">Log In</button>
-        </form>
+        <textarea placeholder="Your Message"></textarea>
+        <br><br>
+            
+        <b><button type="submit">SEND</button></b>
 
-        <br>
         
-        <div class="register-text">
-        Don't have an account? <b><a href="">Register</a></b>
-        </div>
-        
-        </div>
-    </main>
+
+    </form>
+
     <br><br><br><br><br>
     <footer>
         
-        <a href="https://www.facebook.com/RealMadrid/"><img src="https://cdn-icons-png.flaticon.com/128/15047/15047435.png" width="25"></a>
-        <a href="https://www.youtube.com/realmadrid"><img src="https://cdn-icons-png.flaticon.com/128/15047/15047410.png" width="25" ></a>
-        <a href="https://www.instagram.com/realmadrid/"><img src="https://cdn-icons-png.flaticon.com/128/15713/15713420.png" width="25"></a>
+        <a href="https://www.facebook.com/RealMadrid/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuci66Bma6ucZV8Q2XPfS-3Z1HElLnXIoBjd2VQUn_Xg&s=10" width="25"></a>
+        <a href="https://www.youtube.com/realmadrid"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8blINq1LE-AJagGNmxo-tWrNv1UNiBg_FvWU4NFQn1Q&s=10" width="25" ></a>
+        <a href="https://www.instagram.com/realmadrid/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbeSooc1HL4KZ0dNrrXGBEo8G6oIMFXYcIUPXzoNh7iA&s=10" width="25"></a>
         
         <br>
         

@@ -1,10 +1,17 @@
-#title{
-    text-align: center;
+body{
+    background: rgb(186, 195, 212);
+    font-family: sans-serif;
+    margin: 0;
 }
 
-body{
-    background: white;
-    font-family: sans-serif;
+header {
+    background-color: #101d38;
+    color: white;
+    padding: 15px;
+}
+
+#title{
+    text-align: center;
 }
 
 table{
@@ -13,64 +20,45 @@ table{
     border-collapse: collapse;
     text-align: center;
 }
-a:hover{
-    background: white;
-    border: 0px solid #dadce0;
-    color: rgb(5, 154, 30);
+
+#live:hover{
+    color: red;
     text-decoration: none;
 }
 
-a:link{
-    text-decoration: none;
-    color: #000000;
-}
-
-a:active{
-    color: rgb(55, 5, 154);
+#live{
+    color: black;
 }
 
 p{
     text-align: center;
 }
 
-h5{
-    text-align: left;
-    
+th {
+    background-color: #101d38;
+    color: white;
+    font-size: 17px;
 }
 
-th {
-    background-color: rgb(16, 16, 42);
+nav {
+    background-color: #101d38;
+    text-align: center;
+    padding: 15px;
+}
+
+a {
     color: white;
-    font-size: 20px;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #e5b82e;
 }
 
 footer {
-    background-color: rgb(16, 16, 42);
+    background-color: #101d38;
     color: #e0e1dd;
     text-align: center;
-}
-
-.navbar {
-    background-color: #0b1e36;
-    text-align: center;
-}
-
-.navbar a:link, .navbar a:visited {
-    color: white;
-    text-decoration: none;
-
-}
-
-.navbar a:hover {
-    color: #0a4608;
-    text-decoration: underline;
-}
-
-.navbar a:active {
-    color: red;
-}
-
-.navbar, a:link, .navbar, a:visited {
-    color: rgb(109, 13, 13);
-    text-decoration: none;
+    padding: 5px;
 }

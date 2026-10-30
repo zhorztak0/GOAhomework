@@ -4,56 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Real Madrid</title>
-    <style>
+    <style>        
+        body {
+            background: rgb(186, 195, 212);
+            font-family: sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #101d38;
+            color: white;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: #101d38;
+            text-align: center;
+            padding: 15px;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+           color: #e5b82e;
+        }
+
+        ul{
+            list-style-type: circle;
+        }
+
         table{
             width: 100%;
-            border: 1px solid #dadce0;
-            border-collapse: collapse;
+            border: 2px solid #000000;
             text-align: center;
-        }
-
-        a:hover{
-            background: white;
-            border: 0px solid #dadce0;
-            color: rgb(5, 154, 30);
-            text-decoration: none;
-        }
-        h1{
-            color: black;
-        }
-
-        a:link{
-            text-decoration: none;
-            color: #000000;
-        }
-
-        a:active{
-            color: rgb(55, 5, 154);  
+            border-bottom: 5px solid #361313;
+            border-radius: 10px;
         }
 
         #title{
-            text-align: left;
+            text-align: center;
+            border: none;
         }
 
-        body {
-            font-family: sans-serif;
-            background-color: #ffffff;
+        h2{
+            background: rgb(186, 195, 212);
+            border: 6px solid rgb(87, 0, 128);
+            border-radius: 30px;
+            text-align: center;
+            padding: 10px;
+            
         }
-
-        .main-sec {
-            background-color: #ffffff;
-            width: 800px;
-        }
-
-        .main-sec, h2 {
-            text-align: right;
-            color: #0d2247;
-            font-size: 24px;
-        }           
-
+   
         .cup, td {
-            background-color: #ffffff;
-            text-align: left;
+            background-color: rgb(186, 195, 212);
         }
 
         .cup, td, h3 {
@@ -67,59 +74,23 @@
         }
 
         footer {
-            background-color: rgb(16, 16, 42);
+            background-color: #101d38;
             color: #e0e1dd;
             text-align: center;
+            padding: 5px;
         }
-        h5{
-            text-align: left;
-        }
-        .navbar {
-            background-color: #0b1e36;
-            text-align: center;
-        }
-
-        .navbar a:link, .navbar a:visited {
-            color: white;
-            text-decoration: none;
-            font-size: 16px;
-        }
-
-        .navbar a:hover {
-            color: #0a4608;
-            text-decoration: underline;
-        }
-
-        .navbar a:active {
-            color: red;
-        }
-        .navbar, a:link, .navbar, a:visited {
-            color: rgb(109, 13, 13);
-            text-decoration: none;
-            font-size: 16px;
-        }
-
 
     </style>
 </head>
 <body>
     <header>
-         
-        <table>
-            <tr>
-                <td style="text-align: left;">
-                    <h1>Real Madrid</h1>
-                </td>  
-        
-                <td style="text-align: right;"> 
-                    <img src="https://assets.footylogos.com/logos/real-madrid-black-logo-footylogos.svg"  width="60">
-                </td>
-            </tr>
-        </table> 
+        <h1 style="color: gold;">Real Madrid</h1>     
+        <img src="https://www.edigitalagency.com.au/wp-content/uploads/Real-Madrid-logo-white-PNG-large-size.png" width="50">
+    </header>
 
         <b>
-        <nav class="navbar">
-            <a href="index.html">Main</a>
+        <nav>
+            <a href="main.html">Main</a>
             <a href="players.html">Players</a>
             <a href="trophies.html">Trophies</a>
             <a href="history.html">History</a>
@@ -132,7 +103,7 @@
     </header>
 
     <main>
-        <h2 id="title">Chronology</h2>
+        <h4 id="title">Chronology</h4>
 
         <ul>
             <li>
@@ -145,7 +116,7 @@
             </li>
         </ul>
 
-        <section class="main-sec">
+        <section>
             <h2>Achievements 2001-2010</h2>
         </section>
 
@@ -205,7 +176,7 @@
             </li>
         </ul>
 
-        <section class="main-sec">
+        <section>
             <h2>Achievements 2011-2020</h2>
         </section>
 
@@ -265,7 +236,7 @@
             </li>
         </ul>
 
-        <section class="main-sec">
+        <section>
             <h2>Achievements 2021-2030</h2>
         </section>
 
@@ -314,9 +285,10 @@
     <br><br>
 
     <footer>
-        <a href="https://www.facebook.com/RealMadrid/"><img src="https://cdn-icons-png.flaticon.com/128/15047/15047435.png" width="25"></a>
-        <a href="https://www.youtube.com/realmadrid"><img src="https://cdn-icons-png.flaticon.com/128/15047/15047410.png" width="25" ></a>
-        <a href="https://www.instagram.com/realmadrid/"><img src="https://cdn-icons-png.flaticon.com/128/15713/15713420.png" width="25"></a>
+        <a href="https://www.facebook.com/RealMadrid/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuci66Bma6ucZV8Q2XPfS-3Z1HElLnXIoBjd2VQUn_Xg&s=10" width="25"></a>
+        <a href="https://www.youtube.com/realmadrid"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8blINq1LE-AJagGNmxo-tWrNv1UNiBg_FvWU4NFQn1Q&s=10" width="25" ></a>
+        <a href="https://www.instagram.com/realmadrid/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbeSooc1HL4KZ0dNrrXGBEo8G6oIMFXYcIUPXzoNh7iA&s=10" width="25"></a>
+
 
         <br>
 

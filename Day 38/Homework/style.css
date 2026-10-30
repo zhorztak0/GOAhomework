@@ -1,0 +1,32 @@
+body{
+    background-color: burlywood;
+}
+
+h1{
+    padding: 10px;
+    border: solid 5px white;
+    margin: 40px;
+}
+
+p{
+    text-align: justify;
+}
+
+h2{
+    padding: 10px;
+    border-radius: 30px;
+    border: 5px solid #ffffff;
+}
+
+a:hover{
+    color: navy;
+}
+
+a:link{
+    text-decoration: none;
+}
+
+a:active{
+    color: red;
+}
+
