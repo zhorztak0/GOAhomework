@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#main{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin: 100px;
+    gap: 10px;
+}
+
+.child{
+    width: 76px;
+    height: 57px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #4f7cff;
+    color: #ffffff;
+    font-size: 20px;
+    border-radius: 3px;
+}

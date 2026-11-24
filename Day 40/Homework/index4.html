@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        h3{
+            text-align: center;
+        }
+
+        #parent{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            border: 3px dotted black;
+            padding: 10px;
+            width: 80%;
+        }
+
+        .child{
+            background-color: #5078e8;
+            color: white;
+            padding: 30px;
+            margin-right: 10px;
+            font-size: 30px;
+        }
+
+    </style>
+</head>
+<body>
+    <h3>Main Axis -flex-direction: row</h3>
+
+    <h4>Start</h4>
+    <div id="parent">
+        <p class="child">a</p>
+        <p class="child">b</p>
+        <p class="child">c</p>
+    </div>
+    <h4>End</h4>
+</body>
+</html>

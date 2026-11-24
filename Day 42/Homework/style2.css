@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#main{
+    background: #3a7f7f;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    width: 800px;
+    padding: 14px;
+}
+
+.child{
+    background: #f0875d;
+    width: 106px;
+    height: 114px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    padding-top: 14px;
+    font-size: 32px;
+    font-weight: bold;
+}
