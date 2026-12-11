@@ -1,0 +1,35 @@
+<!-- 4) შექმენით საიტი და დაამატეთ background ფოტო. რომ background-ის ფოტოს გაუწერეთ ზომები: 200x200. უკანა ფონი მეორდებოდეს 
+როგორც ჰორიზონტალურად, ასევე - ვერტიკალურადაც. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * { 
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        #photo{
+            width: 1000px;
+            height: 1000px;
+            background-image: url(https://c4.wallpaperflare.com/wallpaper/653/709/137/animals-2560x1440-jaguar-jaguar-wallpaper-preview.jpg);
+            background-size: 200px 200px;
+            background-repeat: repeat;
+        }
+    </style>
+</head>
+<body>
+    <div id="photo"></div>
+</body>
+</html>

@@ -1,0 +1,137 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101010;
+    color: white;
+    
+
+}
+
+header {
+    background-color: #080808;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    color: red
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+
+}
+
+nav a:hover {
+    color: red;
+}
+
+#intro {      
+    height: 550px;
+    background-image: url("https://images.unsplash.com/photo-1777305629162-2b0714518f14?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+        
+}
+
+#intro h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    
+}
+
+#intro p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+#intro button {
+    background-color: red;
+    color: black;
+    border: none;
+    padding: 15px 35px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+#intro button:hover {
+    background-color: white;
+}
+
+#about {
+    padding: 70px;
+    text-align: center;
+}
+
+#about h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+#about p {
+    font-size: 18px;
+}
+
+.cards {
+    padding: 50px;
+    text-align: center;
+}
+
+.cards h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+#div {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #1c1c1c;
+    width: 280px;
+    padding: 30px 20px;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+.card:hover {
+    border-color: red;
+}
+
+.card h3 {
+    color: red;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    color: #888;
+}
+
+
